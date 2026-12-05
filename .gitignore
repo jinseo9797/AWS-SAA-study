@@ -1,0 +1,17 @@
+# 키와 비밀 정보는 절대 올리지 않습니다
+*.pem
+*.ppk
+*.key
+.env
+.env.*
+credentials
+credentials.*
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# OS·편집기 파일
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
